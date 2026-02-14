@@ -1,0 +1,122 @@
+[
+  {
+  "questionNo": "Q1",
+  "question": "What can be inferred about the person who returned the sketchbook?",
+  "options": ["They wanted a reward", "They appreciated Maya’s artwork", "They were Maya’s teacher"],
+  "correct": 1
+},
+{
+  "questionNo": "Q2",
+  "question": "What happened when Maya returned to the park the next day?",
+  "options": ["The bench was empty", "She found a new sketchbook", "Her sketchbook was returned with a note"],
+  "correct": 2
+},
+{
+  "questionNo": "Q3",
+  "question": "What clue shows that Maya’s sketchbook had special value?",
+  "options": ["It had a brown cover", "Her art teacher praised one of the drawings", "It was kept in a bag"],
+  "correct": 1
+},
+{
+  "questionNo": "Q4",
+  "question": "How did Maya feel when she realised her sketchbook was missing?",
+  "options": ["Panicked", "Angry", "Frustrated"],
+  "correct": 0
+},
+{
+  "questionNo": "Q5",
+  "question": "Why was Maya’s sketchbook so important to her?",
+  "options": ["It was expensive", "It belonged to her teacher", "It held her drawings, dreams, and memories"],
+  "correct": 2
+},
+{
+  "questionNo": "Q6",
+  "question": " What do you infer?<br>Mia clutched her stomach and frowned after lunch.",
+  "options": ["Mia is full or feeling sick.", "Mia is happy.", "Mia wants more food."],
+  "correct": 0
+},
+{
+  "questionNo": "Q7",
+  "question": " What do you infer?<br>Liam grabbed his jacket before stepping outside into the grey sky.",
+  "options": ["Liam is going swimming.", "It might be cold or rainy.", "Liam is going to bed."],
+  "correct": 1
+},
+{
+  "questionNo": "Q8",
+  "question": " What do you infer?<br>The baby rubbed her eyes and yawned loudly.",
+  "options": ["The baby is excited.", "The baby is hungry.", "The baby is tired."],
+  "correct": 2
+},
+{
+  "questionNo": "Q9",
+  "question": " What do you infer?<br>Sam checked his alarm twice before going to sleep.",
+  "options": ["Sam wants to wake up on time.", "Sam wanted to go to school.", "Sam does not care about time."],
+  "correct": 0
+},
+{
+  "questionNo": "Q10",
+  "question": " What do you infer?<br>The dog wagged its tail when it heard the leash.",
+  "options": ["The dog is scared.", "The dog expects a walk.", "The dog wants to sleep."],
+  "correct": 1
+},
+{
+  "questionNo": "Q11",
+  "question": "Tom carried an umbrella and wore waterproof shoes, so it is likely that _____.",
+  "options": ["it is raining.", "it is very hot.", "it is snowing."],
+  "correct": 0
+},
+{
+  "questionNo": "Q12",
+  "question": "Raj kept checking the scoreboard, so he was likely feeling _____.",
+  "options": ["bored", "sleepy", "interested or anxious"],
+  "correct": 2
+},
+{
+  "questionNo": "Q13",
+  "question": "When the power went out, people lit candles, which means it was likely _____.",
+  "options": ["noisy", "sunny", "dark"],
+  "correct": 2
+},
+{
+  "questionNo": "Q14",
+  "question": "When the teacher smiled and nodded, the student felt _____.",
+  "options": ["angry", "confident", "confused"],
+  "correct": 1
+},
+{
+  "questionNo": "Q15",
+  "question": "After running for ten minutes, Ava was breathing heavily, which shows she was _____.",
+  "options": ["bored", "cold", "tired"],
+  "correct": 2
+},
+{
+  "questionNo": "Q16",
+  "question": " What do you infer?<br>After hearing thunder, Max hid under the table.",
+  "options": ["Max enjoys loud sounds.", "Max is frightened.", "Max is hungry."],
+  "correct": 1
+},
+{
+  "questionNo": "Q17",
+  "question": " What do you infer?<br>The classroom lights were off, and the chairs were stacked.",
+  "options": ["School is over for the day.", "Class is starting.", "Students are writing a test."],
+  "correct": 0
+},
+{
+  "questionNo": "Q18",
+  "question": " What do you infer?<br>Nina smiled as she opened the envelope marked \"Results.\"",
+  "options": ["Nina is pleased with the outcome.", "Nina dislikes envelopes.", "Nina forgot what it contained."],
+  "correct": 0
+},
+{
+  "questionNo": "Q19",
+  "question": " What do you infer?<br>The ice cream melted quickly in Leo’s hand.",
+  "options": ["The weather is cold.", "The weather is warm.", "Leo is indoors."],
+  "correct": 1
+},
+{
+  "questionNo": "Q20",
+  "question": " What do you infer?<br>Sara reread the instructions before starting the test.",
+  "options": ["Sara wants to understand the task clearly.", "Sara finished the test early.", "Sara is careless."],
+  "correct": 0
+}
+]
